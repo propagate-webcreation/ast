@@ -15,6 +15,11 @@ const faqs: { question: string; answer: AnswerSegment[][] }[] = [
         { text: "1年程度をみていただく必要があります。", bold: true },
       ],
       [
+        { text: "出張や赴任が迫っている方は、" },
+        { text: "3ヶ月コースで、まず必要な場面の表現から身につける", bold: true },
+        { text: "こともできます。" },
+      ],
+      [
         { text: "基礎から学べる別コースもご用意していますので、" },
         { text: "あなたに合ったプランを個別相談でご案内します。", bold: true },
       ],
@@ -89,10 +94,10 @@ const faqs: { question: string; answer: AnswerSegment[][] }[] = [
     ],
   },
   {
-    question: "6か月で終えられるか不安です。",
+    question: "コースの期間内に終えられるか不安です。",
     answer: [
       [
-        { text: "6か月はあくまで目安です。" },
+        { text: "3ヶ月・6ヶ月・1年の期間は、あくまで目安です。" },
         {
           text: "出張やお仕事の繁忙期に合わせて、ご自身のペースで進めていただけます。",
           bold: true,
