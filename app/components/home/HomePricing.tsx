@@ -1,21 +1,21 @@
 const plans = [
   {
+    recommend: "出張や赴任の前に、\n必要な場面から話せるように\nなりたい方におすすめ！",
+    nameDuration: "3",
+    nameSuffix: "ヶ月コース",
+    price: "19.8",
+  },
+  {
     recommend: "過去に学んだけど\n話せなかった方におすすめ！",
     nameDuration: "6",
     nameSuffix: "ヶ月コース",
     price: "33",
   },
   {
-    recommend: "じっくり学びたい方・\n中国語に初めて触れる方に\nおすすめ！",
+    recommend: "仕事で使える中国語を\n本気で身につけたい方に\nおすすめ！",
     nameDuration: "1",
     nameSuffix: "年コース",
     price: "55",
-  },
-  {
-    recommend: "自分のペースで学びたい方・\n習得後もいつでも\n質問したい方におすすめ！",
-    nameDuration: "",
-    nameSuffix: "永久コース",
-    price: "66",
   },
 ];
 
